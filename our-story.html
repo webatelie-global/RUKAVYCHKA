@@ -173,17 +173,18 @@ header {
   border-radius:25px;
   overflow:hidden;
 }
-.story-photo img,
-.photo-dogsaround img {
+
+.photo-placeholder img,
+.photo-dogsaround img,
+.story-photo img {
   width:100%;
-  height:auto;
-  max-height:360px;
+  height:360px;
   display:block;
-  object-fit:contain;
+  object-fit:cover;
   border-radius:25px;
   box-shadow:0 8px 25px rgba(0,0,0,.06);
+  transition:transform .3s ease, box-shadow .3s ease;
 }
-
 
 .photo-placeholder img:hover,
 .photo-dogsaround img:hover,
